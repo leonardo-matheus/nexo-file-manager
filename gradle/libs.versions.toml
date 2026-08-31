@@ -1,0 +1,63 @@
+[versions]
+agp = "8.7.0"
+kotlin = "2.0.0"
+ksp = "2.0.0-1.0.21"
+hilt = "2.51"
+compose-bom = "2024.09.00"
+core-ktx = "1.13.1"
+appcompat = "1.7.0"
+lifecycle = "2.8.0"
+activity-compose = "1.9.0"
+navigation = "2.8.0"
+room = "2.6.1"
+datastore = "1.1.1"
+hilt-navigation = "1.2.0"
+coil = "2.6.0"
+media3 = "1.3.0"
+coroutines = "1.9.0"
+junit5 = "5.11.0"
+mockk = "1.13.10"
+turbine = "1.1.0"
+detekt = "1.23.6"
+ktlint = "12.1.0"
+
+[libraries]
+androidxCoreKtx = { group = "androidx.core", name = "core-ktx", version.ref = "core-ktx" }
+androidxAppcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+androidxLifecycleRuntimeKtx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycle" }
+androidxLifecycleViewModelCompose = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-compose", version.ref = "lifecycle" }
+androidxActivityCompose = { group = "androidx.activity", name = "activity-compose", version.ref = "activity-compose" }
+androidxComposeBom = { group = "androidx.compose", name = "compose-bom", version.ref = "compose-bom" }
+androidxComposeUi = { group = "androidx.compose.ui", name = "ui" }
+androidxComposeUiGraphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidxComposeUiToolingPreview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidxComposeMaterial3 = { group = "androidx.compose.material3", name = "material3" }
+androidxComposeMaterialIcons = { group = "androidx.compose.material", name = "material-icons-extended" }
+androidxNavigationCompose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navigation" }
+hiltAndroid = { group = "com.google.dagger", name = "hilt-android", version.ref = "hilt" }
+hiltCompiler = { group = "com.google.dagger", name = "hilt-compiler", version.ref = "hilt" }
+hiltNavigationCompose = { group = "androidx.hilt", name = "hilt-navigation-compose", version.ref = "hilt-navigation" }
+androidxRoomRuntime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+androidxRoomCompiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+androidxRoomKtx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+androidxDatastore = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "datastore" }
+coilCompose = { group = "io.coil-kt", name = "coil-compose", version.ref = "coil" }
+media3Exoplayer = { group = "androidx.media3", name = "media3-exoplayer", version.ref = "media3" }
+media3Ui = { group = "androidx.media3", name = "media3-ui", version.ref = "media3" }
+media3Common = { group = "androidx.media3", name = "media3-common", version.ref = "media3" }
+kotlinxCoroutinesAndroid = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
+kotlinxCoroutinesTest = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "coroutines" }
+junitApi = { group = "org.junit.jupiter", name = "junit-jupiter-api", version.ref = "junit5" }
+junitEngine = { group = "org.junit.jupiter", name = "junit-jupiter-engine", version.ref = "junit5" }
+mockk = { group = "io.mockk", name = "mockk", version.ref = "mockk" }
+turbine = { group = "app.cash.turbine", name = "turbine", version.ref = "turbine" }
+ktlint = { group = "com.pinterest", name = "ktlint", version.ref = "ktlint" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }

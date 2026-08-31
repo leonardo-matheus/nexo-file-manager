@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+
+# Android
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.jar
+*.war
+*.ear
+
+# Local configuration
+local.properties
+*.iml
+.idea/
+*.hprof
+
+# Keystore
+*.jks
+*.keystore
+
+# Misc
+.DS_Store
+Thumbs.db

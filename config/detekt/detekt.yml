@@ -1,0 +1,87 @@
+build:
+  maxIssues: 0
+  weights:
+    complexity: 1
+    formatting: 1
+    performance: 1
+
+processors:
+  active: true
+  exclude:
+    - 'Test*'
+
+console-reports:
+  active: true
+  exclude:
+    - 'ProjectStatisticsReport'
+    - 'ComplexityReport'
+    - 'NotificationReport'
+
+style:
+  active: true
+  rules:
+    - 'MaxLineLength'
+    - 'TrailingWhitespace'
+    - 'Indentation'
+    - 'MatchingDeclarationOrder'
+    - 'WildcardImport'
+    - 'NoUnusedImports'
+    - 'MagicNumber'
+    - 'UseDataClass'
+    - 'ClassNaming'
+    - 'FunctionNaming'
+    - 'PropertyNaming'
+    - 'PackageNaming'
+    - 'VariableNaming'
+    - 'StringLiteralDuplication'
+    - 'CommentOverPrivateFunction'
+    - 'CommentOverPrivateProperty'
+    - 'DefaultFileTemplate'
+    - 'EmptyLineAfterPackage'
+    - 'EmptyLineAfterImports'
+    - 'NewLineAfterFileAnnotation'
+    - 'LateinitUsage'
+    - 'UnusedPrivateProperty'
+    - 'UnusedPrivateClass'
+    - 'UnusedPrivateFunction'
+    - 'RedundantVisibilityModifier'
+    - 'UnnecessaryAbstractClass'
+    - 'OptionalUnit'
+    - 'UseRequire'
+    - 'SafeCast'
+    - 'ExplicitCollectionItArgument'
+    - 'ExplicitIt'
+    - 'ImplicitDefaultValueOnParameter'
+    - 'PreferToOverPairSyntax'
+
+formatting:
+  active: true
+  rules:
+    - 'Indentation'
+    - 'TrailingWhitespace'
+    - 'NoLineBreakBeforeAssignment'
+    - 'NoLineBreakAfterAssignment'
+    - 'NoMultipleSpaces'
+    - 'NoSpaceAfterUnaryOperator'
+    - 'NoSpaceBeforePostfixOperator'
+    - 'NoSpaceAroundAssignment'
+    - 'NoUnusedImports'
+    - 'MaxLineLength'
+    - 'ChainWrapping'
+    - 'ParameterListWrapping'
+    - 'ForbiddenComment'
+    - 'ForbiddenCommentPattern'
+
+complexity:
+  active: true
+  rules:
+    - 'ComplexCondition'
+    - 'LongMethod'
+    - 'LongParameterList'
+    - 'TooManyFunctions'
+
+performance:
+  active: true
+  rules:
+    - 'SpreadOperator'
+    - 'UnnecessaryTemporaryInstantiation'

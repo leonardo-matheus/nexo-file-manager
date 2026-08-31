@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nexo</string>
+
+    <!-- Home -->
+    <string name="hello">Hello,</string>
+    <string name="search">Search</string>
+    <string name="settings">Settings</string>
+    <string name="storage">Internal Storage</string>
+    <string name="storage_free">%1$d GB free of %2$d GB</string>
+    <string name="quick_access">Quick access</string>
+    <string name="connected">Connected</string>
+    <string name="recent">Recent</string>
+    <string name="view_all">View all</string>
+    <string name="no_recent_files">No recent files</string>
+    <string name="storage_system">System</string>
+    <string name="storage_apps">Apps</string>
+    <string name="storage_media">Media</string>
+    <string name="storage_downloads">Downloads</string>
+
+    <!-- Categories -->
+    <string name="cat_images">Images</string>
+    <string name="cat_videos">Videos</string>
+    <string name="cat_audio">Audio</string>
+    <string name="cat_documents">Documents</string>
+    <string name="cat_archives">Archives</string>
+    <string name="cat_apks">APKs</string>
+
+    <!-- Files -->
+    <string name="files">Files</string>
+    <string name="search_folder">Search in folder</string>
+    <string name="no_results">No results</string>
+    <string name="empty_folder">Empty folder</string>
+    <string name="selected_count">%1$d selected</string>
+    <string name="select">Select</string>
+    <string name="cancel_selection">Cancel selection</string>
+    <string name="new_folder">New folder</string>
+    <string name="send_file">Send file</string>
+    <string name="sort">Sort</string>
+
+    <!-- Cloud & Network -->
+    <string name="cloud_and_network">Cloud &amp; Network</string>
+    <string name="cloud_accounts">Cloud accounts</string>
+    <string name="no_cloud_accounts">No accounts connected</string>
+    <string name="connect_cloud_hint">Connect Google Drive, Dropbox or OneDrive</string>
+    <string name="add_provider">Add provider</string>
+    <string name="network_connections">Network connections</string>
+    <string name="no_network_connections">No saved connections</string>
+    <string name="connect_network_hint">Connect via FTP, SFTP, SMB or WebDAV</string>
+    <string name="new_connection">New FTP / SFTP / SMB connection</string>
+    <string name="google_drive">Google Drive</string>
+    <string name="dropbox">Dropbox</string>
+    <string name="onedrive">OneDrive</string>
+    <string name="box">Box</string>
+    <string name="network">Network</string>
+    <string name="free_space">%1$s free</string>
+
+    <!-- Tools -->
+    <string name="tools">Tools</string>
+    <string name="tools_subtitle">Root, system and memory</string>
+    <string name="root_not_available">Root not available</string>
+    <string name="root_not_available_hint">Grant root access for advanced features</string>
+    <string name="system_apps">System apps</string>
+    <string name="system_apps_sub">View and manage apps</string>
+    <string name="processes_ram">Processes &amp; RAM</string>
+    <string name="processes_ram_sub">Monitor and kill processes</string>
+    <string name="storage_analyzer">Storage analyzer</string>
+    <string name="storage_analyzer_sub">Detailed view by category</string>
+    <string name="find_duplicates">Find duplicates</string>
+    <string name="find_duplicates_sub">Duplicate files by hash</string>
+    <string name="private_vault">Private vault</string>
+    <string name="private_vault_sub">Protected by biometrics</string>
+
+    <!-- Actions -->
+    <string name="share">Share</string>
+    <string name="copy">Copy</string>
+    <string name="move">Move</string>
+    <string name="rename">Rename</string>
+    <string name="compress">Compress</string>
+    <string name="extract">Extract</string>
+    <string name="properties">Properties</string>
+    <string name="delete">Delete</string>
+    <string name="more_options">More options</string>
+    <string name="rename_success">Renamed successfully</string>
+    <string name="delete_success">Deleted</string>
+    <string name="error_generic">Error: %1$s</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_cloud">Cloud</string>
+    <string name="nav_tools">Tools</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage">Storage permission required</string>
+    <string name="permission_notifications">Notification permission required</string>
+</resources>

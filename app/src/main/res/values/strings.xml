@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nexo</string>
+
+    <!-- Home -->
+    <string name="hello">Olá,</string>
+    <string name="search">Buscar</string>
+    <string name="settings">Configurações</string>
+    <string name="storage">Armazenamento Interno</string>
+    <string name="storage_free">%1$d GB livres de %2$d GB</string>
+    <string name="quick_access">Acesso rápido</string>
+    <string name="connected">Conectado</string>
+    <string name="recent">Recentes</string>
+    <string name="view_all">Ver tudo</string>
+    <string name="no_recent_files">Nenhum arquivo recente</string>
+    <string name="storage_system">Sistema</string>
+    <string name="storage_apps">Apps</string>
+    <string name="storage_media">Mídia</string>
+    <string name="storage_downloads">Downloads</string>
+
+    <!-- Categories -->
+    <string name="cat_images">Imagens</string>
+    <string name="cat_videos">Vídeos</string>
+    <string name="cat_audio">Áudio</string>
+    <string name="cat_documents">Documentos</string>
+    <string name="cat_archives">Compactados</string>
+    <string name="cat_apks">APKs</string>
+
+    <!-- Files -->
+    <string name="files">Arquivos</string>
+    <string name="search_folder">Buscar nesta pasta</string>
+    <string name="no_results">Nenhum resultado</string>
+    <string name="empty_folder">Pasta vazia</string>
+    <string name="selected_count">%1$d selecionado(s)</string>
+    <string name="select">Selecionar</string>
+    <string name="cancel_selection">Cancelar seleção</string>
+    <string name="new_folder">Nova pasta</string>
+    <string name="send_file">Enviar arquivo</string>
+    <string name="sort">Ordenar</string>
+
+    <!-- Cloud & Network -->
+    <string name="cloud_and_network">Nuvem e Rede</string>
+    <string name="cloud_accounts">Contas na nuvem</string>
+    <string name="no_cloud_accounts">Nenhuma conta conectada</string>
+    <string name="connect_cloud_hint">Conecte Google Drive, Dropbox ou OneDrive</string>
+    <string name="add_provider">Adicionar provedor</string>
+    <string name="network_connections">Conexões de rede</string>
+    <string name="no_network_connections">Nenhuma conexão salva</string>
+    <string name="connect_network_hint">Conecte-se via FTP, SFTP, SMB ou WebDAV</string>
+    <string name="new_connection">Nova conexão FTP / SFTP / SMB</string>
+    <string name="google_drive">Google Drive</string>
+    <string name="dropbox">Dropbox</string>
+    <string name="onedrive">OneDrive</string>
+    <string name="box">Box</string>
+    <string name="network">Rede</string>
+    <string name="free_space">%1$s livres</string>
+
+    <!-- Tools -->
+    <string name="tools">Ferramentas</string>
+    <string name="tools_subtitle">Root, sistema e memória</string>
+    <string name="root_not_available">Root não disponível</string>
+    <string name="root_not_available_hint">Conceda acesso root para recursos avançados</string>
+    <string name="system_apps">Apps do sistema</string>
+    <string name="system_apps_sub">Visualizar e gerenciar apps</string>
+    <string name="processes_ram">Processos e RAM</string>
+    <string name="processes_ram_sub">Monitorar e encerrar processos</string>
+    <string name="storage_analyzer">Analisador de armazenamento</string>
+    <string name="storage_analyzer_sub">Visão detalhada por categoria</string>
+    <string name="find_duplicates">Localizar duplicados</string>
+    <string name="find_duplicates_sub">Arquivos duplicados por hash</string>
+    <string name="private_vault">Cofre privado</string>
+    <string name="private_vault_sub">Protegido por biometria</string>
+
+    <!-- Actions -->
+    <string name="share">Compartilhar</string>
+    <string name="copy">Copiar</string>
+    <string name="move">Mover</string>
+    <string name="rename">Renomear</string>
+    <string name="compress">Compactar</string>
+    <string name="extract">Extrair</string>
+    <string name="properties">Propriedades</string>
+    <string name="delete">Excluir</string>
+    <string name="more_options">Mais opções</string>
+    <string name="rename_success">Renomeado com sucesso</string>
+    <string name="delete_success">Excluído</string>
+    <string name="error_generic">Erro: %1$s</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Início</string>
+    <string name="nav_files">Arquivos</string>
+    <string name="nav_cloud">Nuvem</string>
+    <string name="nav_tools">Ferramentas</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage">Permissão de armazenamento necessária</string>
+    <string name="permission_notifications">Permissão de notificações necessária</string>
+</resources>
